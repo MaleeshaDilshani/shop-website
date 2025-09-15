@@ -1,0 +1,52 @@
+body { 
+  scroll-behavior: smooth; 
+}
+
+.product-card img { 
+  object-fit: contain; 
+  height: 180px; 
+}
+
+.sticky-top.blur { 
+  backdrop-filter: saturate(180%) blur(8px); 
+  background: rgba(255,255,255,0.8); 
+}
+
+.category-pill { 
+  cursor: pointer; 
+}
+
+.highlight { 
+  background: yellow; 
+  padding: 0 .2rem; 
+}
+
+.price { 
+  font-weight: 700; 
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
+  gap: 1rem; 
+}
+
+.card:hover { 
+  transform: translateY(-2px); 
+  transition: .2s; 
+  box-shadow: 0 0.75rem 1.2rem rgba(0,0,0,.08); 
+}
+
+.offcanvas { 
+  width: 380px; 
+}
+
+.hero { 
+  background: linear-gradient(135deg, #f8fafc, #eef2ff); 
+  border-radius: 1rem; 
+}
+
+.badge-cat { 
+  background: #eef2ff; 
+  color: #3730a3; 
+}
